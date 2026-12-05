@@ -1,0 +1,17 @@
+{
+  "seed": 20261202,
+  "bootstrap_resamples": 1000,
+  "numpy": "2.3.5",
+  "pandas": "3.0.1",
+  "scenarios_per_experiment": 333,
+  "inputs": {
+    "original_cases": 2462,
+    "original_reductions": 501,
+    "paired_reductions": 494,
+    "retained_reductions": 237,
+    "dense_cases": 1849,
+    "dense_patients": 1785,
+    "seconds": 209.3873574733734
+  },
+  "checks": "passed"
+}

@@ -28,3 +28,12 @@ analysis/**/*.json
 figures/
 new_figures/
 delivery/
+
+# Explicit public aggregate outputs for the controlled temporal-resolution extension.
+!analysis/controlled_temporal_resolution_20261202/Data/*.csv
+!analysis/controlled_temporal_resolution_20261202/Tables/*.csv
+!analysis/controlled_temporal_resolution_20261202/Audit/*.csv
+!analysis/controlled_temporal_resolution_20261202/Audit/*.json
+!analysis/controlled_temporal_resolution_20261202/Validation/*.csv
+!analysis/controlled_temporal_resolution_20261202/Validation/*.json
+!analysis/controlled_temporal_resolution_20261202/sha256_manifest.json

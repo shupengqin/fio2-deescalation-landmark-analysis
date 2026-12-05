@@ -72,3 +72,9 @@ Run the following from each indicated stage folder. `<db>` means repeat for `mim
 ## Verification boundary
 
 The release preparation did not rerun extraction or patient-level bootstrap analyses. Only data-free source checks and mathematical fixtures were run. Governed datasets and intermediate outputs are not provided; those are needed to execute the statistical scripts. Bootstrap counts, seeds, estimand and source-specific definitions are retained in the scripts. Check the resulting sample sizes, missingness, support diagnostics, failures and risk bounds before comparing manuscript estimates.
+
+## Controlled temporal-resolution experiment
+
+The current high-resolution extension is in `analysis/controlled_temporal_resolution_20261202/`; its README records the execution order and the separate NumPy/pandas environment. Set `SICDB_EXTRACT_DIR` to the private directory containing the reconstructed v2, v4 and v6 stage folders. The existing extraction and minute-reconstruction scripts above generate those governed inputs. The extension's `Data/`, `Tables/`, `Audit/` and `Validation/` folders contain aggregate outputs; they match Additional file 3. `private/` remains excluded from version control.
+
+Run `python analysis/controlled_temporal_resolution_20261202/Code/verify_package.py` for data-free package checks, or follow the extension README to regenerate results with authorized extracts. Path corrections in this publication update only align the code with its distributed folder layout. The original computational functions and archived numerical outputs are unchanged. The main study and extension environments are documented separately rather than implying that the original analyses ran in one environment.

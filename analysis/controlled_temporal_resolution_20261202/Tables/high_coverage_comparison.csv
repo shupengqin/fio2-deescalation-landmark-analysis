@@ -1,0 +1,9 @@
+﻿Characteristic,High coverage,Not high coverage
+"Cases, n",1849,613
+"Distinct patients, n",1785,603
+"Age, source-coded years","65.0 [55.0, 75.0]","70.0 [55.0, 80.0]"
+"Baseline FiO₂, %","49.0 [40.5, 58.2]","50.8 [42.5, 63.5]"
+"Baseline saturation, %","97.8 [96.7, 99.3]","98.3 [97.0, 99.4]"
+"Time since ICU admission, h","3.6 [2.0, 19.0]","10.0 [3.0, 35.1]"
+"Hourly-defined reduction, n/N (%)",296/1849 (16.0),205/613 (33.4)
+"Recorded hospital death, n/N (%)",442/1849 (23.9),162/613 (26.4)

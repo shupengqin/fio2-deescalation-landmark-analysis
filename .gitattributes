@@ -1,0 +1,2 @@
+# Preserve the distributed source-data package bytes and its SHA-256 manifest.
+analysis/controlled_temporal_resolution_20261202/** -text

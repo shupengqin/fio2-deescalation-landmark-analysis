@@ -1,0 +1,23 @@
+{
+  "exposure_threshold_boundaries": "passed",
+  "missing_values_not_carried_forward": "passed",
+  "scenario_counts_transitions_and_intervals": "passed",
+  "one_sample_operator_identity": "passed",
+  "independent_source_native_cohort_reconstruction": "2462 cases; selected hours match exactly",
+  "decoded_minute_mean_vs_source_native": {
+    "minute_cases": 2443,
+    "source_cases": 2462,
+    "common_cases": 2439,
+    "same_hour": 2426,
+    "source_only": 23,
+    "minute_only": 4,
+    "interpretation": "Stored source-hour values and cleaned decoded-minute summaries are distinct input representations. Reselection experiments use internally consistent decoded-minute references. The original native cohort is independently reproduced, not replaced."
+  },
+  "flagged_rows_in_fixed_cache": 0,
+  "source_only_case_audit": {
+    "minute baseline unavailable at native selected hour": 20,
+    "minute next-setting unavailable at native selected hour": 2,
+    "minute mean change outside binary contrast at native selected hour": 1
+  },
+  "no_future_data_and_followup_boundary_checks": "passed"
+}

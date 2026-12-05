@@ -1,0 +1,23 @@
+{
+  "date": "2026-12-06",
+  "existing_original_scripts": "unchanged",
+  "new_extension": "analysis/controlled_temporal_resolution_20261202",
+  "public_package_manifest": "23 payload files verified",
+  "aggregate_consistency": "passed",
+  "offset_audit_rows": 60,
+  "authorized_retained_input_checks": {
+    "validate_analysis.py": "passed against authorized retained inputs",
+    "refine_reporting.py": "passed against authorized retained inputs",
+    "audit_trailing.py": "passed against authorized retained inputs",
+    "existing_aggregate_results": "unchanged"
+  },
+  "formula_fixtures": {
+    "count": 2,
+    "execution": "Original aipw function and exact original fixtures executed using AST extraction; unrelated sklearn model imports omitted because that dependency is not in the publication-check runtime."
+  },
+  "figure3_aggregate_plot": "executed successfully",
+  "numerical_outputs_changed": false,
+  "statistical_models_refitted": false,
+  "full_bootstrap_rerun_for_publication": false,
+  "patient_level_data_published": false
+}

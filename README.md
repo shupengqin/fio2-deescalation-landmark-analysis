@@ -2,7 +2,7 @@
 
 Analysis code accompanying **Recording Availability and Time Aggregation Shape Documented FiO₂ Decreases Across Three Critical-Care Databases: A Measurement and Selection Analysis**.
 
-This repository contains extraction SQL, cohort construction, statistical estimation, diagnostic and figure-generation code for MIMIC-IV, eICU-CRD and SICdb. It is a code-only release. Repository creation and later code commits are not prospective study registration.
+This repository contains extraction SQL, cohort construction, statistical estimation, diagnostic and figure-generation code for MIMIC-IV, eICU-CRD and SICdb. It also includes aggregate outputs for the controlled temporal-resolution experiment; patient-level source data remain governed. Repository creation and later code commits are not prospective study registration.
 
 ## Scientific scope
 
@@ -19,9 +19,10 @@ The study is observational and exploratory. Its initial mortality-oriented quest
 1. Read [data access and governance](docs/DATA_ACCESS.md).
 2. Follow [environment configuration and execution order](docs/REPRODUCING.md).
 3. Consult [manuscript-to-code mapping](docs/ANALYSIS_MAP.md).
-4. Run the data-free checks: `python tools/validate_release.py` and `python analysis/audited_reanalysis_v2/test_estimand.py`.
+4. For the current Figure 3 and Tables S17–S18, use [the controlled temporal-resolution extension](analysis/controlled_temporal_resolution_20261202/README.txt). Its contents match Additional file 3.
+5. Run the data-free checks: `python tools/validate_release.py` and `python analysis/audited_reanalysis_v2/test_estimand.py`.
 
-The release contains no patient records, source archives, fitted individual predictions, credentials, private signal-review packets, manuscript files or clinical data outputs. Credentialed source access is required for statistical reproduction. The original computation environment is recorded in `analysis/software_versions.json`. Full analyses are computationally intensive and write controlled outputs next to their scripts; execute a copy in a private, unshared working directory.
+The release contains no patient records, source archives, fitted individual predictions, credentials, private signal-review packets, manuscript files or patient-level clinical outputs. Credentialed source access is required for statistical reproduction. The original computation environment is recorded in `analysis/software_versions.json`. Full analyses are computationally intensive and write controlled outputs next to their scripts; execute a copy in a private, unshared working directory.
 
 ## Layout
 
@@ -38,3 +39,7 @@ Release preparation checks Python syntax, permitted file types, hard-coded crede
 ## Citation and reuse
 
 Until the manuscript has a verified publication record, cite the repository URL together with the exact Git commit used. No publication DOI, invented author list or registration identifier is supplied. Public visibility does not confer access to the governed databases. No open-source license has been selected by the authors for this initial release; public inspection should not be mistaken for an unrestricted reuse license.
+
+## December 2026 update
+
+`analysis/controlled_temporal_resolution_20261202/` contains the SICdb thinning and trailing-summary experiment, aggregate source data, classification denominators, validation records, the 60-offset last-valid audit, and Figure 3 reproduction code. Run `python analysis/controlled_temporal_resolution_20261202/Code/verify_package.py` to check the public package without patient data. Its numerical outputs are unchanged from Additional file 3 supplied with the manuscript. The update corrects packaged input/output paths and synchronizes documentation with the current manuscript numbering. See [update notes](docs/UPDATE_2026-12-06.md).

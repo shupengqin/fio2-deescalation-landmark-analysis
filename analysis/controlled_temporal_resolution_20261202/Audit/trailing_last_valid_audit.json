@@ -1,0 +1,20 @@
+{
+  "status": "verified against original minute arrays and all 60 archived offsets",
+  "zero_offset": {
+    "offset": 0,
+    "reference_reductions": 234,
+    "classifiable_reference_reductions": 234,
+    "retained": 234,
+    "conditional_retention": 1.0
+  },
+  "last_offset": {
+    "offset": 59,
+    "reference_reductions": 234,
+    "classifiable_reference_reductions": 85,
+    "retained": 19,
+    "conditional_retention": 0.2235294117647059
+  },
+  "case_averaged_conditional_retention_percent": 67.63506066690638,
+  "reported_conditional_retention_percent": 67.63506066690638,
+  "interpretation": "Nonzero offsets move window endpoints earlier while the reference stays at exact bin ends. Coverage controls classifiability. The published last-valid decline is not produced by coverage alone."
+}

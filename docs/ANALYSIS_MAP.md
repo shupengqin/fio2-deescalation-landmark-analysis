@@ -18,6 +18,18 @@
 | All-term reference balance main figure | v7 `make_figure2.py` |
 | Conceptual confounding/selection schematic | editorial v9 `redraw_s5.py` |
 
-Full-cohort mortality is the reference endpoint in the revised series. Earlier exploratory work used recorded 28-day death; the change is disclosed in manuscript Methods and the analysis-development table. Folder timestamps are not evidence of preregistration. The separate private review renderer creates a local clinical signal packet, not completed clinical adjudication.
+Recording availability, exposure reclassification and cohort selection are the primary analyses; MIMIC-IV hospital mortality is a specification example. Earlier exploratory work used recorded 28-day death; the change is disclosed in manuscript Methods and the analysis-development table. Folder timestamps are not evidence of preregistration. The separate private review renderer creates a local clinical signal packet, not completed clinical adjudication.
 
 `source_provenance.json` maps public scripts to hashes of the retained author analysis package. Portability edits change input configuration, not estimator functions, thresholds, seeds or bootstrap counts. The optional private renderer was separated from the v6 aggregate renderer. Document-production and literature-audit programs are not statistical dependencies and were omitted.
+
+## Current submission numbering
+
+| Current display | Source code / aggregate outputs |
+|---|---|
+| Main Figure 1; Table 1; Tables S9–S11, S19–S20 | v2/v3 cohort and recording scripts; v4 hospital_and_exposure.py |
+| Main Figure 2; Table 2; Tables S12–S16 | v4 minute extraction; v5 paired minute analyses; v6 independent eligibility and trajectory analyses |
+| Main Figure 3; Tables S17–S18 | controlled_temporal_resolution_20261202/Code and Data, Tables, Audit folders |
+| Main Table 3 | v2 reference/specification estimators; v5 entry-timing restriction |
+| Tables E1–E29; Figures E1–E2 | Extended diagnostic analyses in v2–v6 and the calendar-group extension |
+
+Main Table 4 contains suggested reporting considerations and introduces no new statistical analysis. Earlier figure/table numbers in historical scripts refer to the display layout at the time of execution.
